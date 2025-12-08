@@ -28,11 +28,12 @@ def draw_boxes(image: Image.Image, predictions):
     return image
 
 
-# Roboflow Inference Settings
-API_KEY = "fESURXCH0DsiWn9eNyAM"  # 🔑 Replace with your real key
-PROJECT = "my-first-project-7d6kk"
-VERSION = 1
-URL = f"https://detect.roboflow.com/my-first-project-7d6kk/1?api_key=fESURXCH0DsiWn9eNyAM"
+# Roboflow Inference Settings (now from secrets)
+API_KEY = st.secrets["API_KEY"]
+PROJECT = st.secrets["PROJECT"]
+VERSION = st.secrets["VERSION"]
+URL = f"https://detect.roboflow.com/{PROJECT}/{VERSION}?api_key={API_KEY}"
+
 
 # Streamlit UI
 st.set_page_config(page_title="Rose Color Detector", layout="centered")
