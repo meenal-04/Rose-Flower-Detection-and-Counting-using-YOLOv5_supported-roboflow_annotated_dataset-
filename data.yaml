@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['pink_rose', 'red_rose', 'white_rose', 'yellow_rose']
+
+roboflow:
+  workspace: dlmodelannotatordataset
+  project: my-first-project-7d6kk
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dlmodelannotatordataset/my-first-project-7d6kk/dataset/1

@@ -1,0 +1,11 @@
+torch>=1.7
+opencv-python
+Pillow
+streamlit
+pyyaml
+matplotlib
+pandas
+numpy
+tqdm
+seaborn
+ultralytics==8.0.20
