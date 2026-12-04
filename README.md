@@ -158,14 +158,3 @@ By implementing YOLOv5, the project provides an image-based solution that reduce
 - Deploy the application as a web-based platform.
 
 ---
-
-## 👩‍💻 Author
-
-**Meenal Shelar**
-
-- GitHub: [@meenal-04](https://github.com/meenal-04)
-
----
-
-⭐ If you find this project interesting, consider giving the repository a star!
-
